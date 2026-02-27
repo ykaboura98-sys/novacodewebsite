@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yassine Digital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+  color:white;
+  overflow-x:hidden;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+}
+
+nav h2{
+  font-weight:800;
+  color:#00f7ff;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00f7ff;
+}
+
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:50px;
+  animation: fadeIn 2s ease forwards;
+}
+
+.hero span{
+  color:#00f7ff;
+}
+
+.hero p{
+  margin-top:20px;
+  font-size:18px;
+  opacity:0;
+  animation: fadeIn 2s ease forwards;
+  animation-delay:1s;
+}
+
+.btn{
+  margin-top:30px;
+  padding:15px 35px;
+  background:#00f7ff;
+  border:none;
+  color:black;
+  font-weight:600;
+  cursor:pointer;
+  border-radius:30px;
+  transition:0.4s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #00f7ff;
+}
+
+.section{
+  padding:80px 10%;
+  text-align:center;
+}
+
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+  margin-top:40px;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  padding:30px;
+  width:250px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #00f7ff;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:black;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>YassineDev</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>We Build <span>Amazing Websites</span></h1>
+  <p>Modern • Fast • Professional Design</p>
+  <button class="btn">Get Started</button>
+</div>
+
+<div class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Landing Pages</h3>
+      <p>High converting modern pages.</p>
+    </div>
+    <div class="card">
+      <h3>Business Websites</h3>
+      <p>Professional online presence.</p>
+    </div>
+    <div class="card">
+      <h3>UI Design</h3>
+      <p>Clean and premium interfaces.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 Yassine Digital Agency
+</footer>
+
+</body>
+</html>
